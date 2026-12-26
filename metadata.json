@@ -1,0 +1,6 @@
+{
+  "name": "ThaiDub AI",
+  "description": "แอปพากย์เสียงละครต่างภาษาเป็นภาษาไทยด้วย AI แยกเสียงตัวละคร แปลบท และสร้างเสียงพากย์จริงพร้อมปรับจังหวะและปากขยับ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

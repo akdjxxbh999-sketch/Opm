@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">ThaiDub AI</string>
+    <string name="app_tagline">พากย์ละครไทยด้วย AI</string>
+    <string name="home_welcome">สวัสดี พร้อมสร้างเสียงพากย์แล้ว</string>
+    <string name="badge_free_v1">ฟรีทุกฟีเจอร์ • ไม่ต้องสมัคร</string>
+
+    <!-- 4-Tab Bottom Navigation -->
+    <string name="nav_home">หน้าหลัก</string>
+    <string name="nav_projects">ผลงาน</string>
+    <string name="nav_create">สร้างวิดีโอ</string>
+    <string name="nav_settings">ตั้งค่า</string>
+
+    <!-- Home Actions -->
+    <string name="action_import_video">นำเข้าวิดีโอ</string>
+    <string name="action_import_video_desc">แปลและพากย์ไทยอัตโนมัติ</string>
+    <string name="action_import_image">นำเข้ารูปภาพ</string>
+    <string name="action_import_image_desc">สร้างฉากพูดจากรูปตัวละคร</string>
+    <string name="home_characters_title">ตัวละคร AI</string>
+    <string name="home_recent_title">งานล่าสุด</string>
+    <string name="home_processing_title">กำลังประมวลผล</string>
+    <string name="see_all">ดูทั้งหมด</string>
+
+    <!-- Projects -->
+    <string name="projects_title">ผลงานทั้งหมด</string>
+    <string name="projects_empty_title">ยังไม่มีผลงานพากย์เสียง</string>
+    <string name="projects_empty_desc">นำเข้าวิดีโอหรือรูปภาพเพื่อเริ่มพากย์ไทยได้ทันที</string>
+    <string name="projects_start_now">เริ่มสร้างวิดีโอ</string>
+    <string name="project_status_draft">ฉบับร่าง</string>
+    <string name="project_status_analyzed">แปลบทแล้ว</string>
+    <string name="project_status_dubbed">พากย์แล้ว</string>
+    <string name="project_status_exported">บันทึกแล้ว</string>
+
+    <!-- Create Screen -->
+    <string name="create_title">สร้างวิดีโอพากย์ไทย</string>
+    <string name="create_subtitle">เลือกสื่อจากเครื่อง แล้วให้ AI แปลและพากย์ให้อัตโนมัติ</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">ตั้งค่า</string>
+    <string name="settings_section_voice">เสียงพากย์เริ่มต้น</string>
+    <string name="settings_section_sync">จังหวะเสียง &amp; Lip Sync</string>
+    <string name="settings_section_app">ข้อมูลแอป</string>
+
+    <!-- Voices -->
+    <string name="voice_preview_btn">ฟังตัวอย่าง</string>
+    <string name="voice_stop_btn">หยุด</string>
+    <string name="voice_generating">กำลังสร้างเสียง…</string>
+    <string name="voice_use_for_video">ใช้เสียงนี้พากย์วิดีโอ</string>
+    <string name="voice_selected_label">เสียงที่เลือกไว้</string>
+
+    <!-- Editor & Pipeline -->
+    <string name="action_analyze_ai">ให้ AI ฟังและแปลบทไทย</string>
+    <string name="action_generate_script_image">ให้ AI สร้างบทพูดจากรูป</string>
+    <string name="action_dub_all">พากย์เสียงไทยทุกบทอัตโนมัติ</string>
+    <string name="action_preview_video">ดูตัวอย่างวิดีโอก่อนบันทึก</string>
+    <string name="action_export_video">บันทึกวิดีโอพากย์ไทย (.mp4)</string>
+    <string name="action_delete">ลบผลงาน</string>
+    <string name="action_add_line">เพิ่มบท</string>
+    <string name="label_characters">ตัวละครที่แยกได้</string>
+    <string name="label_dialogue">บทสนทนาภาษาไทย</string>
+    <string name="label_lip_sync_mode">ระบบ AI Lip Sync</string>
+    <string name="lip_sync_note">ซิงก์จังหวะเสียงพากย์ให้ตรงช่วงพูดและแสดงไกด์ปากขยับ AI (การเปลี่ยนรูปปากบนใบหน้าจริงในไฟล์ MP4 ต้องเชื่อมเซิร์ฟเวอร์ GPU เช่น Wav2Lip / LivePortrait เพิ่มเติม)</string>
+    <string name="label_original_volume">ระดับเสียงต้นฉบับ (เพลง/บรรยากาศ)</string>
+    <string name="label_dub_volume">ระดับเสียงพากย์ไทย</string>
+    <string name="export_success_title">บันทึกวิดีโอสำเร็จ</string>
+    <string name="export_success_desc">บันทึกไฟล์ MP4 พากย์ไทยไปยังโฟลเดอร์ Movies/ThaiDubAI เรียบร้อยแล้ว</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_back">ย้อนกลับ</string>
+    <string name="cd_play">เล่น</string>
+    <string name="cd_pause">หยุดชั่วคราว</string>
+    <string name="cd_empty_projects">ยังไม่มีผลงาน</string>
+    <string name="cd_plan_info">ข้อมูลแพ็กเกจ</string>
+    <string name="cd_delete_line">ลบบทพูดนี้</string>
+    <string name="cd_play_line">ฟังเสียงบทนี้</string>
+    <string name="cd_lipsync_overlay">แสดงไกด์ปากขยับ AI</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ios_canvas_bg">#F5F7FC</color>
+    <color name="ios_sky_blue">#4F9CF9</color>
+    <color name="ios_lavender">#9B82F3</color>
+    <color name="ios_slate_text">#1D2433</color>
+</resources>
